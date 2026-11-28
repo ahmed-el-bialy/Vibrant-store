@@ -53,7 +53,7 @@ class ProductCard extends StatelessWidget {
                             model.image ??
                             "https://imgs.search.brave.com/V2Opmlbzv_9kqjYLmk69cRg_ji1FXvO-CKjyCyFMaYI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tdmVj/dG9yLzQwNC1wYWdl/LWZvdW5kLXNlYXJj/aC1lcnJvci13ZWIt/aWxsdXN0cmF0aW9u/XzU4NTAyNC00NTku/anBnP3NlbXQ9YWlz/X2h5YnJpZCZ3PTc0/MCZxPTgw",
                         fit: BoxFit.cover,
-                        placeholder: (context, url) => ImagePlaceHolder(),
+                        placeholder: (context, url) => const ImagePlaceHolder(),
                       ),
                     ),
                     Positioned(

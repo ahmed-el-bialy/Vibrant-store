@@ -3,14 +3,14 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flux_store/core/helper/shared_prefs_helper.dart';
 import 'package:flux_store/core/networking/dio_factory.dart';
+import 'package:flux_store/core/routing/app_router.dart';
+import 'package:flux_store/core/routing/route_names.dart';
+import 'package:flux_store/core/theming/app_colors.dart';
 import 'package:flux_store/features/auth/data/repo/auth_repo.dart';
 import 'package:flux_store/features/auth/data/web_services/auth_api_service.dart';
 import 'package:flux_store/features/auth/logic/auth_cubit.dart';
 import 'package:flux_store/features/cart/logic/cart_cubit.dart';
 import 'package:flux_store/features/wishlist/logic/wishlist_cubit.dart';
-
-import 'core/routing/app_router.dart';
-import 'core/routing/route_names.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -52,6 +52,12 @@ class VibrantStoreApp extends StatelessWidget {
         ensureScreenSize: true,
         builder: (_, child) {
           return MaterialApp(
+            title: 'Flux Store',
+            theme: ThemeData(
+              useMaterial3: true,
+              colorScheme: ColorScheme.fromSeed(seedColor: AppColors.blue),
+              scaffoldBackgroundColor: AppColors.white,
+            ),
             initialRoute: isLoggedIn ? RouteNames.home : RouteNames.signIn,
             onGenerateRoute: appRouter.generateRoute,
             debugShowCheckedModeBanner: false,

@@ -13,7 +13,7 @@ class DetailsScreen extends StatelessWidget {
     return BlocBuilder<ProductDetailsCubit, ProductDetailsState>(
       builder: (context, state) {
         if (state is ProductDetailsLoading) {
-          return Scaffold(
+          return const Scaffold(
             backgroundColor: AppColors.white,
             body: Center(
               child: CircularProgressIndicator(color: AppColors.blue),

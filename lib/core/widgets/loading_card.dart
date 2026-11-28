@@ -22,7 +22,7 @@ class LoadingCard extends StatelessWidget {
             borderRadius: BorderRadius.circular(18.r),
             boxShadow: [
               BoxShadow(
-                color: AppColors.black,
+                color: AppColors.black.withValues(alpha: 0.1),
                 blurRadius: 10,
                 spreadRadius: 2,
                 offset: const Offset(0, 4),

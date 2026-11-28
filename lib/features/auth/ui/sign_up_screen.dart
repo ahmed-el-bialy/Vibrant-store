@@ -225,7 +225,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                         ),
                         verticalSpacing(20),
 
-                        SocialButtonsRow(),
+                        const SocialButtonsRow(),
 
                         verticalSpacing(20),
                         FittedBox(

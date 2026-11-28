@@ -70,7 +70,7 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
                 ),
                 onChanged: (value) {
                   setState(() {
-                    if (value == null && value!.isEmpty) {
+                    if (value == null || value.isEmpty) {
                       filteredCategories = List.from(
                         CategoriesData.categoryList,
                       );
@@ -84,7 +84,6 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
                           .toList();
                     }
                   });
-                  return null;
                 },
               ),
             ),

@@ -21,11 +21,11 @@ class StickyBottomCTA extends StatelessWidget {
     final outOfStock = stock == 0;
 
     return Container(
-      height: 64.h + MediaQuery.of(context).padding.bottom,
+      height: 64.h + MediaQuery.paddingOf(context).bottom,
       padding: EdgeInsets.only(
         left: 24.w,
         right: 24.w,
-        bottom: MediaQuery.of(context).padding.bottom + 8.h,
+        bottom: MediaQuery.paddingOf(context).bottom + 8.h,
         top: 8.h,
       ),
       decoration: BoxDecoration(

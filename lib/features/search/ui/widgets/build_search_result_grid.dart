@@ -18,7 +18,7 @@ class BuildSearchResultsGrid extends StatelessWidget {
       bloc: searchCubit,
       builder: (context, state) {
         if (state is SearchLoading) {
-          return LoadingProductsGridView();
+          return const LoadingProductsGridView();
         }
 
         if (state is SearchSuccess) {

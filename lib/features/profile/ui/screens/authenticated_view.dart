@@ -58,7 +58,7 @@ class _AuthenticatedViewState extends State<AuthenticatedView> {
 
             verticalSpacing(30),
 
-            SettingsSection(),
+            const SettingsSection(),
 
             verticalSpacing(30),
 

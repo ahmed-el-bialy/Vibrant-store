@@ -36,7 +36,7 @@ class SectionTitle extends StatelessWidget {
             sectionName,
             style: titleStyle ?? AppTextStyles.fontBlack18SimiBold,
           ),
-          Spacer(flex: 1),
+          const Spacer(flex: 1),
           actionName != null
               ? GestureDetector(
                   onTap: onTap ?? () {},
@@ -45,7 +45,7 @@ class SectionTitle extends StatelessWidget {
                     style: actionStyle ?? AppTextStyles.fontBlue14Medium,
                   ),
                 )
-              : Spacer(flex: 1),
+              : const Spacer(flex: 1),
         ],
       ),
     );

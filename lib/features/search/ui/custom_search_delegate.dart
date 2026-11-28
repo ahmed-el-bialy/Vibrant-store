@@ -20,8 +20,8 @@ class CustomSearchDelegate extends SearchDelegate {
 
   @override
   ThemeData appBarTheme(BuildContext context) {
-    return ThemeData(
-      appBarTheme: AppBarTheme(backgroundColor: AppColors.white),
+    return Theme.of(context).copyWith(
+      appBarTheme: const AppBarTheme(backgroundColor: AppColors.white, elevation: 0),
       inputDecorationTheme: InputDecorationTheme(
         hintStyle: TextStyle(color: AppColors.grayText, fontSize: 16.sp),
         border: InputBorder.none,
@@ -30,9 +30,10 @@ class CustomSearchDelegate extends SearchDelegate {
         errorBorder: InputBorder.none,
         disabledBorder: InputBorder.none,
       ),
-      textTheme: TextTheme(
+      textTheme: Theme.of(context).textTheme.copyWith(
         titleLarge: TextStyle(color: AppColors.black, fontSize: 16.sp),
       ),
+      scaffoldBackgroundColor: AppColors.white,
     );
   }
 

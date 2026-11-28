@@ -51,7 +51,7 @@ class ProductImage extends StatelessWidget {
           ),
           if (hasDiscount)
             Positioned(
-              top: MediaQuery.of(context).padding.top,
+              top: MediaQuery.paddingOf(context).top,
               left: 28.w,
               child: Container(
                 padding: EdgeInsets.symmetric(horizontal: 10.w, vertical: 6.h),

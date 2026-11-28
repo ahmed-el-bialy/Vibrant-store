@@ -33,7 +33,7 @@ class ProfileScreen extends StatelessWidget {
           backgroundColor: AppColors.white,
           body: state is AuthSuccess
               ? AuthenticatedView(state: state)
-              : GuestView(),
+              : const GuestView(),
         );
       },
     );

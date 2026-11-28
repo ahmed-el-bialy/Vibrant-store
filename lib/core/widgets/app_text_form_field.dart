@@ -41,7 +41,7 @@ class AppTextFormField extends StatelessWidget {
   final TextInputAction? textInputAction;
   final TextEditingController? controller;
   final FormFieldValidator<String>? validator;
-  final FormFieldValidator<String>? onChanged;
+  final ValueChanged<String>? onChanged;
 
   @override
   Widget build(BuildContext context) {

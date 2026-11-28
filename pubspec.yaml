@@ -19,7 +19,7 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.11.4
+  sdk: ^3.7.0
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -35,36 +35,35 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.9
   # networking .
-  dio: ^5.10.0
-  retrofit_generator: ^10.2.7
-  retrofit: ^4.9.2
+  dio: ^5.8.0+1
+  retrofit: ^4.4.2
   pretty_dio_logger: ^1.4.0
 
-  font_awesome_flutter: ^11.0.0
+  font_awesome_flutter: ^10.8.0
   # Contains code to deal with internationalized/localized messages.
-  intl: ^0.20.3
+  intl: ^0.20.2
   # A flutter plugin for adapting screen and font size.Guaranteed to look good on different models.
   flutter_screenutil: ^5.9.3
   # Flutter library to load and cache network images. Can also be used with placeholder and error widgets.
   cached_network_image: ^3.4.1
   # Automatically generate code for converting to and from JSON to annotation .
-  json_annotation: ^4.11.0
+  json_annotation: ^4.9.0
   # Customize Flutter's default white native splash screen with background color and splash image.
-  flutter_native_splash: ^2.4.8
+  flutter_native_splash: ^2.4.4
   # A package which simplifies the task of updating your Flutter app's launcher icon.
-  flutter_launcher_icons: ^0.14.4
+  flutter_launcher_icons: ^0.14.3
   # Helps you to change or rename your flutter project BundleId and AppName for Ios, Android, macOS and Linux platforms
-  rename: ^3.1.0
+  rename: ^3.0.2
   # Easily configure any flutter application with global variables using a `.env` file.
-  flutter_dotenv: ^6.0.1
+  flutter_dotenv: ^5.2.1
   # A package provides an easy way to add shimmer effect in Flutter project
   shimmer: ^3.0.0
   # Simple direct Service Locator that allows to decouple the interface from a concrete implementation and to access the concrete implementation from everywhere in your App
-  get_it: ^9.2.1
+  get_it: ^8.0.3
   # Flutter widgets that make it easy to implement the Bloc (Business Logic Component) design pattern.
-  flutter_bloc: ^9.1.1
+  flutter_bloc: ^9.0.0
   # Flutter plugin for reading and writing simple key-value pairs.
-  shared_preferences: ^2.5.5
+  shared_preferences: ^2.5.2
 
 dev_dependencies:
   flutter_test:
@@ -75,12 +74,13 @@ dev_dependencies:
   # activated in the `analysis_options.yaml` file located at the root of your
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
-  flutter_lints: ^6.0.0
+  flutter_lints: ^5.0.0
+  retrofit_generator: ^9.1.9
   # Automatically generate code for converting to and from JSON by annotating Dart classes.
-  json_serializable: ^6.14.0
+  json_serializable: ^6.9.4
 
   # A build system for Dart code generation and modular compilation.
-  build_runner: ^2.15.1
+  build_runner: ^2.4.15
 
 
 # For information on the generic Dart part of this file, see the

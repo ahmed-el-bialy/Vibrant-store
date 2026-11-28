@@ -255,7 +255,7 @@ class _LogInScreenState extends State<LogInScreen> {
                         ),
                         verticalSpacing(25),
 
-                        SocialButtonsRow(),
+                        const SocialButtonsRow(),
 
                         verticalSpacing(15),
                         FittedBox(

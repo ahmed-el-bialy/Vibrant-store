@@ -7,12 +7,13 @@ class LoadingProductsGridView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GridView.builder(
-      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
         crossAxisCount: 2,
         childAspectRatio: .6,
       ),
+      itemCount: 6,
       itemBuilder: (context, index) {
-        return LoadingCard();
+        return const LoadingCard();
       },
     );
   }

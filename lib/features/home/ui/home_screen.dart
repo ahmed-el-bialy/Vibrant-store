@@ -123,7 +123,7 @@ class HomeScreen extends StatelessWidget {
           BlocBuilder<GetAllProductsCubit, GetAllProductsState>(
             builder: (context, state) {
               if (state is GetAllProductsLoading) {
-                return LoadingProductsSliverGridView();
+                return const LoadingProductsSliverGridView();
               }
               if (state is GetAllProductsLoadedSuccessfully) {
                 return ProductsSliverGridView(models: state.products);
@@ -133,7 +133,7 @@ class HomeScreen extends StatelessWidget {
                   child: Center(child: Text(state.errorMessage)),
                 );
               } else {
-                return SliverToBoxAdapter(
+                return const SliverToBoxAdapter(
                   child: Center(child: Text("there was an Error")),
                 );
               }
