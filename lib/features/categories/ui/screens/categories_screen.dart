@@ -5,6 +5,7 @@ import 'package:flux_store/core/widgets/app_text_form_field.dart';
 import 'package:flux_store/features/categories/data/local/categories_data.dart';
 import 'package:flux_store/features/main_layout/ui/main_layout_screen.dart';
 
+import '../../../../core/constants/app_constants.dart';
 import '../../../../core/theming/app_colors.dart';
 import '../../../../core/theming/app_text_styles.dart';
 import '../widgets/categories_grid_view.dart';
